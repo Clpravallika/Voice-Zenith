@@ -6,7 +6,7 @@ Zenith is a voice-first assistant for people who cannot read or write, and for e
 
 Built for the Scaler x Wispr Flow **India Runs on Voice** hackathon.
 
-**Live demo:** https://bucolic-seahorse-6c0ced.netlify.app (open in Chrome on a phone and allow the microphone)
+**Live demo:** https://candid-puppy-2f2a7c.netlify.app (open in Chrome on a phone and allow the microphone)
 
 ## How it works
 1. Tap your language (हिन्दी, తెలుగు or English). Zenith greets in it and asks what the person needs.
